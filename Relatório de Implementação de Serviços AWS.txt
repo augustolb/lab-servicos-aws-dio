@@ -1,0 +1,39 @@
+RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
+Data: 12 de janeiro de 2026
+Empresa: VivazCorretora de Seguros
+Responsável: Augusto
+
+Introdução
+Este relatório apresenta o processo de implementação de ferramentas na empresa Vivaz, realizado por Augusto. O objetivo do projeto foi elencar 3 serviços AWS, com a finalidade de realizar diminuição de custos imediatos, modernizar a gestão de dados e automatizar processos operacionais de uma corretora que atende grandes seguradoras como Allianz, Porto Seguro e Yelum.
+
+Descrição do Projeto
+O projeto de implementação de ferramentas foi dividido em 3 etapas, cada uma com seus objetivos específicos. A seguir, serão descritas as etapas do projeto:
+
+Etapa 1:
+
+Nome da ferramenta: Amazon RDS (Relational Database Service)
+
+Foco da ferramenta: Automação de Banco de Dados e Centralização de Informações.
+
+Descrição de caso de uso: Substituição do sistema de registro manual atualmente realizado no Notion por um banco de dados relacional de alta performance. O Amazon RDS permite a organização estruturada de informações de clientes de automóveis, casas e empresas. A migração elimina o trabalho manual de imput de dados, reduz erros de preenchimento e garante que a base de clientes da Vivaz tenha integridade e segurança de nível corporativo (LGPD).
+
+Etapa 2:
+
+Nome da ferramenta: Amazon SES (Simple Email Service) / Amazon SNS
+
+Foco da ferramenta: Automação de Comunicação e Cobrança.
+
+Descrição de caso de uso: Implementação de uma régua de cobrança automatizada para envio de boletos e lembretes de parcelas. O sistema monitora as datas de vencimento no RDS e dispara notificações automáticas aos clientes. Isso reduz o tempo gasto pela equipe em cobranças manuais e diminui a inadimplência, especialmente em contratos de fiança locatícia.
+
+Etapa 3:
+
+Nome da ferramenta: Amazon Textract
+
+Foco da ferramenta: Inteligência Artificial e Processamento de Documentos.
+
+Descrição de caso de uso: Utilização de IA para a leitura automática de apólices e propostas das seguradoras parceiras. O Textract extrai os dados dos documentos PDF e os envia diretamente para o banco de dados RDS, eliminando a necessidade de redigitação humana e acelerando o processo de pós-venda e conferência de documentos.
+
+Conclusão
+A implementação de ferramentas na empresa Vivaz tem como esperado a transição de um modelo de gestão manual e descentralizado para uma infraestrutura tecnológica robusta e automatizada. Os benefícios incluem a redução de custos operacionais, o fim do imput manual de dados, maior segurança jurídica para as informações dos segurados e um aumento significativo na produtividade da equipe, o que aumentará a eficiência e a competitividade da empresa no mercado de seguros. Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
+
+Assinatura do Responsável pelo Projeto:
